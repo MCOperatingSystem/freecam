@@ -1,0 +1,17 @@
+{
+	"freecam_mcos.title": "Freecam",
+	"key.category.freecam_mcos.main": "Freecam",
+	"key.freecam_mcos.toggle": "Turn freecam on or off",
+	"freecam_mcos.on": "Freecam on. Scroll to change speed",
+	"freecam_mcos.off": "Freecam off",
+	"freecam_mcos.hurt": "Freecam off: you got hurt",
+	"freecam_mcos.speed": "Speed: %s blocks per second",
+	"freecam_mcos.speed.tip": "You can also scroll while flying. Hold sprint to go 2.5 times faster.",
+	"freecam_mcos.help": "Press %s in a world to turn it on or off",
+	"freecam_mcos.option.through": "Fly through blocks",
+	"freecam_mcos.option.through.tip": "Off: walls and the ground stop the camera.",
+	"freecam_mcos.option.hurt_stop": "Turn off when you get hurt",
+	"freecam_mcos.option.hurt_stop.tip": "Brings you back to your player as soon as something damages it.",
+	"freecam_mcos.option.clicks": "Clicking works while flying",
+	"freecam_mcos.option.clicks.tip": "Your player attacks, mines and uses items where it was looking when you turned freecam on, not where the camera looks."
+}

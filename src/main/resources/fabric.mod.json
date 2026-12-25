@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "freecam_mcos",
+	"version": "${version}",
+	"name": "Freecam",
+	"description": "Fly the camera around, even through walls, while your player stays where it is. Press F4.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/freecam"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["net.kinggregv.freecam.FreecamClient"],
+		"modmenu": ["net.kinggregv.freecam.compat.ModMenuIntegration"]
+	},
+	"mixins": [
+		{"config": "freecam_mcos.mixins.json", "environment": "client"}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "freecam_mcos_test",
+	"version": "1",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": ["net.kinggregv.freecam.test.FreecamTest"]
+	},
+	"depends": {
+		"freecam_mcos": "*"
+	}
+}

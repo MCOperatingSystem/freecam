@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.freecam.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["CameraMixin", "GameRendererMixin", "KeyboardInputMixin", "MinecraftMixin", "MouseHandlerMixin", "ScreenEffectRendererMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
